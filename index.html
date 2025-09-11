@@ -8,40 +8,43 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 
 </head>
-<body>
+<body class="overflow-x-hidden">
    
     <div class="flex justify-around items-center">
         <h1 class="text-3xl ">Company <span class="text-indigo-500">Logo</span> </h1>
-        <ul class="flex gap-10 font-medium">
+        <ul class="sm:flex hidden gap-10 font-medium">
             <li>Home</li>
             <li>About Us</li>
             <li>AContact Us</li>
         </ul>
-        <div>
+        <div class="hidden lg:block">
             <button class="bg-indigo-500 py-1 px-6 text-white rounded">Sing in</button>
             <button class="bg-indigo-500 py-1 px-6 text-white rounded">Sing up</button>
         </div>
+        <div class=" lg:hidden">
+            <i class="fa-solid fa-bars text-3xl"></i>
+        </div>
     </div>
-    <div class="flex items-center justify-around mt-10">
-        <div >
-            <h1 class="text-5xl font-semibold my-2" >WOMEN'S NEW IN</h1>
+    <div class="lg:flex items-center place-self-center gap-10 justify-around mt-10">
+        <div class="ml-1">
+            <h1 class="text-4xl font-semibold my-2" >WOMEN'S NEW IN</h1>
             <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Optio, adipisci <br> distinctio! Quasi, nobis aut fugit libero.</p>
             <button class=" bg-indigo-500 py-1 px-8 rounded-md my-2">Shop now</button>
         </div>
-        <img class="w-[500px] h-[500px] rounded-3xl" src="https://i.pinimg.com/1200x/55/09/fc/5509fcaa67a5468218592d908171562e.jpg" alt="">
+        <img class="lg:w-[500px] ml-1 lg:h-[500px] w-[360px] h-[350px] rounded-3xl" src="https://i.pinimg.com/1200x/55/09/fc/5509fcaa67a5468218592d908171562e.jpg" alt="">
     </div>
     <div >
         <h1 class="text-4xl font-semibold text-center" >Our product</h1>
-        <div class="grid grid-cols-4 place-self-center gap-10">
-        <div class="bg-white w-[200px] h-[340px] p-4">
-            <img class="w-[180px] h-[250px]" src="https://i.pinimg.com/1200x/55/09/fc/5509fcaa67a5468218592d908171562e.jpg" alt="">
+        <div class="grid lg:grid-cols-4 grid-cols-2 place-self-center gap-3 lg:gap-10">
+        <div class="bg-white w-[200px] h-[340px] p-4 shadow-2xl">
+            <img class="w-[180px] h-[250px]" src="https://i.pinimg.com/736x/ef/23/57/ef2357055c4047085bb886a71a5fbb0d.jpg" alt="">
             <h1 class="my-1">Abaya</h1>
             <div class="flex justify-between">
                 <p>$25</p>
                 <button class="bg-indigo-500 py-1 px-1 rounded text-white hover:bg-indigo-300">Add to chart</button>
             </div>
         </div>
-        <div class="bg-white w-[200px] h-[340px] p-4">
+        <div class="bg-white w-[200px] h-[340px] p-4 shadow-2xl">
             <img class="w-[180px] h-[250px]" src="https://images.pexels.com/photos/3272517/pexels-photo-3272517.jpeg" alt="">
             <h1 class="my-1">Abaya</h1>
             <div class="flex justify-between">
@@ -49,7 +52,7 @@
                 <button class="bg-indigo-500 py-1 px-1 rounded text-white hover:bg-indigo-300">Add to chart</button>
             </div>
         </div>
-        <div class="bg-white w-[200px] h-[340px] p-4">
+        <div class="bg-white w-[200px] h-[340px] p-4 shadow-2xl">
             <img class="w-[180px] h-[250px]" src="https://images.pexels.com/photos/33713535/pexels-photo-33713535.jpeg" alt="">
             <h1 class="my-1">Abaya</h1>
             <div class="flex justify-between">
@@ -57,7 +60,7 @@
                 <button class="bg-indigo-500 py-1 px-1 rounded text-white hover:bg-indigo-300">Add to chart</button>
             </div>
         </div>
-        <div class="bg-white w-[200px] h-[340px] p-4">
+        <div class="bg-white w-[200px] h-[340px] p-4 shadow-2xl">
             <img class="w-[180px] h-[250px]" src="https://images.pexels.com/photos/8422391/pexels-photo-8422391.jpeg" alt="">
             <h1 class="my-1">Abaya</h1>
             <div class="flex justify-between">
@@ -65,32 +68,32 @@
                 <button class="bg-indigo-500 py-1 px-1 rounded text-white hover:bg-indigo-300">Add to chart</button>
             </div>
         </div>
-        <div class="bg-white w-[200px] h-[340px] p-4">
-            <img class="w-[180px] h-[250px]" src="https://images.pexels.com/photos/5973517/pexels-photo-5973517.jpeg" alt="">
+        <div class="bg-white w-[200px] h-[340px] p-4 shadow-2xl">
+            <img class="w-[180px] h-[250px]" src="https://i.pinimg.com/736x/95/ab/3e/95ab3e6082e65c024334ce99a6e38291.jpg" alt="">
             <h1 class="my-1">Abaya</h1>
             <div class="flex justify-between">
                 <p>$25</p>
                 <button class="bg-indigo-500 py-1 px-1 rounded text-white hover:bg-indigo-300">Add to chart</button>
             </div>
         </div>
-        <div class="bg-white w-[200px] h-[340px] p-4">
-            <img class="w-[180px] h-[250px]" src="https://images.pexels.com/photos/8250040/pexels-photo-8250040.jpeg" alt="">
+        <div class="bg-white w-[200px] h-[340px] p-4 shadow-2xl">
+            <img class="w-[180px] h-[250px]" src="https://i.pinimg.com/736x/a0/70/f0/a070f0c0f6463af342447cf43872f563.jpg" alt="">
             <h1 class="my-1">Abaya</h1>
             <div class="flex justify-between">
                 <p>$25</p>
                 <button class="bg-indigo-500 py-1 px-1 rounded text-white hover:bg-indigo-300">Add to chart</button>
             </div>
         </div>
-        <div class="bg-white w-[200px] h-[340px] p-4">
-            <img class="w-[180px] h-[250px]" src="https://images.pexels.com/photos/8250040/pexels-photo-8250040.jpeg" alt="">
+        <div class="bg-white w-[200px] h-[340px] p-4 shadow-2xl">
+            <img class="w-[180px] h-[250px]" src="https://i.pinimg.com/1200x/f8/df/b8/f8dfb8b21849ed17043ad9483f6ca976.jpg" alt="">
             <h1 class="my-1">Abaya</h1>
             <div class="flex justify-between">
                 <p>$25</p>
                 <button class="bg-indigo-500 py-1 px-1 rounded text-white hover:bg-indigo-300">Add to chart</button>
             </div>
         </div>
-        <div class="bg-white w-[200px] h-[340px] p-4">
-            <img class="w-[180px] h-[250px]" src="https://images.pexels.com/photos/8250040/pexels-photo-8250040.jpeg" alt="">
+        <div class="bg-white w-[200px] h-[340px] p-4 shadow-2xl">
+            <img class="w-[180px] h-[250px]" src="https://i.pinimg.com/736x/25/03/f7/2503f7bc0434be571e345aac2a1844ce.jpg" alt="">
             <h1 class="my-1">Abaya</h1>
             <div class="flex justify-between">
                 <p>$25</p>
@@ -99,8 +102,8 @@
         </div>
         </div>
     </div>
-    <div class=" bg-indigo-500 w-full h-[450px] flex justify-evenly items-center" >
-        <img class="w-[400px] h-[420px] rounded-2xl"  src="https://i.pinimg.com/736x/30/c2/f6/30c2f6c5eccaca811bf0248597dbc211.jpg" alt="">
+    <div class=" bg-indigo-500 w-full lg:h-[450px] h-[450px] lg:p-0 p-10 lg:flex justify-evenly items-center mt-2" >
+        <img class="lg:w-[400px] lg:h-[420px] w-[250px] h-[250px] rounded-2xl"  src="https://i.pinimg.com/736x/30/c2/f6/30c2f6c5eccaca811bf0248597dbc211.jpg" alt="">
         <div class="text-white">
         <p>Gete Discount</p>
         <h1>SUMMER UP TO 50% OFF ALL PRODUCT</h1>
@@ -110,9 +113,9 @@
 
     <div class="text-center">
         <h1 class="text-4xl">Testimonials</h1>
-        <div class="flex justify-center gap-10 mt-4">
+        <div class="lg:flex justify-center items-center place-self-center gap-10 mt-4">
 
-        <div class="bg-white shadow-2xl w-[300px] h-[250px] rounded-md p-4 " >
+        <div class="bg-white shadow-2xl w-[300px] h-[250px] lg:mt-0 mt-4 rounded-md p-4 " >
         <div class="flex items-center">
             <img class="w-[50px] h-[50px] rounded-full"  src="https://i.pinimg.com/736x/f6/61/ea/f661ea61616909838a9fbfeda0d2ea14.jpg" alt="">
             <h1>Alia</h1>
@@ -125,10 +128,10 @@
         <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Qui recusandae, <br> fuga, modi assumenda velit odit libero sit iste, animi architecto repudiandae </p>
         </div>
 
-        <div class="bg-white shadow-2xl w-[300px] h-[250px] rounded-md p-4">
+        <div class="bg-white shadow-2xl w-[300px] h-[250px] lg:mt-0 mt-4 rounded-md p-4">
         <div class="flex items-center">
-            <img class="w-[50px] h-[50px] rounded-full"  src="https://i.pinimg.com/736x/f6/61/ea/f661ea61616909838a9fbfeda0d2ea14.jpg" alt="">
-            <h1>Alia</h1>
+            <img class="w-[50px] h-[50px] rounded-full"  src="https://i.pinimg.com/736x/60/a1/71/60a1719d559469dbb6bfa1b6d0890e5e.jpg" alt="">
+            <h1>John</h1>
         </div>
         <i class="fa-solid fa-star text-yellow-500"></i>
         <i class="fa-solid fa-star text-yellow-500"></i>
@@ -137,10 +140,10 @@
         <i class="fa-solid fa-star"></i>
         <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Qui recusandae, <br> fuga, modi assumenda velit odit libero sit iste, animi architecto repudiandae </p>
         </div>
-        <div class="bg-white shadow-2xl w-[300px] h-[250px] rounded-md p-4">
+        <div class="bg-white shadow-2xl w-[300px] h-[250px] lg:mt-0 mt-4 rounded-md p-4">
         <div class="flex items-center">
-            <img class="w-[50px] h-[50px] rounded-full"  src="https://i.pinimg.com/736x/f6/61/ea/f661ea61616909838a9fbfeda0d2ea14.jpg" alt="">
-            <h1>Alia</h1>
+            <img class="w-[50px] h-[50px] rounded-full"  src="https://i.pinimg.com/1200x/f8/e3/f0/f8e3f00d9fd1eb767db8e7d0405efe5a.jpg" alt="">
+            <h1>Kajel</h1>
         </div>
         <i class="fa-solid fa-star text-yellow-500"></i>
         <i class="fa-solid fa-star text-yellow-500"></i>
@@ -153,24 +156,24 @@
         </div>
 
     </div>
-    <div class="bg-indigo-500 h-[200px] text-white flex gap-10 justify-around pt-10 mt-2 ">
+    <div class="bg-indigo-500 lg:h-[200px] text-white lg:flex lg:p-0 p-4 gap-10 justify-around pt-10 lg:mt-2 mt-4 ">
         <div>
-        <h1 class="text-2xl border-b-2 border-white" >Company Logo</h1>
+        <h1 class="text-2xl border-b-2 border-white lg:w-0 w-[200px] " >Company Logo</h1>
         Lorem ipsum, dolor sit amet consectetur adipisicing elit. <br> Tempora consectetur quia corrupti!
         </div>
         <ul>
-            <h1 class="text-xl text-black border-white border-b-2 mb-2">About links</h1>
+            <h1 class="text-xl text-black border-white lg:w-0 w-[200px] border-b-2 lg:mt-0 mt-4 mb-2">About links</h1>
             <li>Home</li>
             <li>About Us</li>
             <li>Contact Us</li>
         </ul>
         <ul>
-            <h1 class="text-xl text-black border-white border-b-2 mb-2">Policy</h1>
+            <h1 class="text-xl text-black border-white lg:w-0 w-[200px] border-b-2 mb-2">Policy</h1>
             <li>terms</li>
             <li>Privacy</li>
         </ul>
         <ul>
-            <h1 class="text-xl text-black border-white border-b-2 mb-2">Contact Us</h1>
+            <h1 class="text-xl text-black border-white lg:w-0 w-[200px] border-b-2 mb-2">Contact Us</h1>
             <i class="fa-solid fa-phone"></i>
             <span>6170768762</span>
             <br>
@@ -178,7 +181,7 @@
             <span>company@gemail.com</span>
         </ul>
         <ul>
-            <h1 class="text-xl text-black border-white border-b-2 mb-2">Social media Links</h1>
+            <h1 class="text-xl text-black border-white lg:w-0 w-[200px] border-b-2 mb-2">Social media Links</h1>
             <i class="fa-brands fa-facebook"></i>
             <span>fa-facebook</span>
             <br>
